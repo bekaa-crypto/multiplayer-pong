@@ -1,0 +1,26 @@
+{
+  "name": "multi-player-pong",
+  "version": "1.0.0",
+  "description": "Backend for a real-time multiplayer Pong game using Node.js and Socket.IO. Manages game state, player connections, and real-time gameplay communication.",
+  "homepage": "https://github.com/bekaa-crypto/multiplayer-pong#readme",
+  "bugs": {
+    "url": "https://github.com/bekaa-crypto/multiplayer-pong/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bekaa-crypto/multiplayer-pong.git"
+  },
+  "license": "ISC",
+  "author": "Bereket Libona",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {}
+}
